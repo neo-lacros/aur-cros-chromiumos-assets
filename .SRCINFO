@@ -1,0 +1,14 @@
+pkgbase = cros-chromiumos-assets
+	pkgdesc = ChromiumOS-specific boot splash and UI assets (skips Arch-provided fonts and Adapta GTK theme)
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform/chromiumos-assets
+	arch = any
+	license = BSD-3-Clause
+	makedepends = git
+	source = chromiumos-assets::git+https://chromium.googlesource.com/chromiumos/platform/chromiumos-assets.git#branch=main
+	source = LICENSE
+	sha256sums = SKIP
+	sha256sums = 90e5a966c3eca128b30b96173dfdbb8c7ed27ed40a4c9d011280d22bf21a9c72
+
+pkgname = cros-chromiumos-assets
